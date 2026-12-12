@@ -1,9 +1,9 @@
 
-if (NOT EXISTS "/home/jonas/Code2/C++/small_games/Craft/build/deps/glfw/install_manifest.txt")
-  message(FATAL_ERROR "Cannot find install manifest: \"/home/jonas/Code2/C++/small_games/Craft/build/deps/glfw/install_manifest.txt\"")
+if (NOT EXISTS "/home/jonas/dev/cpp/small_games/Craft/build/deps/glfw/install_manifest.txt")
+  message(FATAL_ERROR "Cannot find install manifest: \"/home/jonas/dev/cpp/small_games/Craft/build/deps/glfw/install_manifest.txt\"")
 endif()
 
-file(READ "/home/jonas/Code2/C++/small_games/Craft/build/deps/glfw/install_manifest.txt" files)
+file(READ "/home/jonas/dev/cpp/small_games/Craft/build/deps/glfw/install_manifest.txt" files)
 string(REGEX REPLACE "\n" ";" files "${files}")
 
 foreach (file ${files})

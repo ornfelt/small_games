@@ -1,6 +1,6 @@
 CMakeFiles/pacman.dir/pacman.c.o: \
-  /home/jonas/Code2/C++/small_games/pacman/pacman.c \
-  /home/jonas/Code2/C++/small_games/pacman/sokol/sokol_app.h \
+  /home/jonas/dev/cpp/small_games/pacman/pacman.c \
+  /home/jonas/dev/cpp/small_games/pacman/sokol/sokol_app.h \
   /usr/lib/llvm-14/lib/clang/14.0.6/include/stddef.h \
   /usr/lib/llvm-14/lib/clang/14.0.6/include/__stddef_max_align_t.h \
   /usr/lib/llvm-14/lib/clang/14.0.6/include/stdint.h \
@@ -20,9 +20,9 @@ CMakeFiles/pacman.dir/pacman.c.o: \
   /usr/include/aarch64-linux-gnu/bits/stdint-intn.h \
   /usr/include/aarch64-linux-gnu/bits/stdint-uintn.h \
   /usr/lib/llvm-14/lib/clang/14.0.6/include/stdbool.h \
-  /home/jonas/Code2/C++/small_games/pacman/sokol/sokol_gfx.h \
-  /home/jonas/Code2/C++/small_games/pacman/sokol/sokol_audio.h \
-  /home/jonas/Code2/C++/small_games/pacman/sokol/sokol_glue.h \
+  /home/jonas/dev/cpp/small_games/pacman/sokol/sokol_gfx.h \
+  /home/jonas/dev/cpp/small_games/pacman/sokol/sokol_audio.h \
+  /home/jonas/dev/cpp/small_games/pacman/sokol/sokol_glue.h \
   /usr/include/assert.h /usr/include/string.h \
   /usr/include/aarch64-linux-gnu/bits/types/locale_t.h \
   /usr/include/aarch64-linux-gnu/bits/types/__locale_t.h \

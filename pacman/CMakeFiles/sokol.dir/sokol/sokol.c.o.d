@@ -1,6 +1,6 @@
 CMakeFiles/sokol.dir/sokol/sokol.c.o: \
-  /home/jonas/Code2/C++/small_games/pacman/sokol/sokol.c \
-  /home/jonas/Code2/C++/small_games/pacman/sokol/sokol_app.h \
+  /home/jonas/dev/cpp/small_games/pacman/sokol/sokol.c \
+  /home/jonas/dev/cpp/small_games/pacman/sokol/sokol_app.h \
   /usr/lib/llvm-14/lib/clang/14.0.6/include/stddef.h \
   /usr/lib/llvm-14/lib/clang/14.0.6/include/__stddef_max_align_t.h \
   /usr/lib/llvm-14/lib/clang/14.0.6/include/stdint.h \
@@ -96,10 +96,10 @@ CMakeFiles/sokol.dir/sokol/sokol.c.o: \
   /usr/include/aarch64-linux-gnu/bits/types/struct_itimerspec.h \
   /usr/include/aarch64-linux-gnu/bits/setjmp.h \
   /usr/include/aarch64-linux-gnu/bits/types/struct___jmp_buf_tag.h \
-  /home/jonas/Code2/C++/small_games/pacman/sokol/sokol_gfx.h \
+  /home/jonas/dev/cpp/small_games/pacman/sokol/sokol_gfx.h \
   /usr/lib/llvm-14/lib/clang/14.0.6/include/float.h /usr/include/GL/gl.h \
   /usr/include/GL/glext.h /usr/include/KHR/khrplatform.h \
-  /home/jonas/Code2/C++/small_games/pacman/sokol/sokol_audio.h \
+  /home/jonas/dev/cpp/small_games/pacman/sokol/sokol_audio.h \
   /usr/include/alsa/asoundlib.h /usr/include/unistd.h \
   /usr/include/aarch64-linux-gnu/bits/posix_opt.h \
   /usr/include/aarch64-linux-gnu/bits/environments.h \
@@ -125,4 +125,4 @@ CMakeFiles/sokol.dir/sokol/sokol.c.o: \
   /usr/include/alsa/mixer.h /usr/include/alsa/seq_event.h \
   /usr/include/alsa/seq.h /usr/include/alsa/seqmid.h \
   /usr/include/alsa/seq_midi_event.h \
-  /home/jonas/Code2/C++/small_games/pacman/sokol/sokol_glue.h
+  /home/jonas/dev/cpp/small_games/pacman/sokol/sokol_glue.h

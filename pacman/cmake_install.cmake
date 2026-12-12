@@ -1,4 +1,4 @@
-# Install script for directory: /home/jonas/Code2/C++/small_games/pacman
+# Install script for directory: /home/jonas/dev/cpp/small_games/pacman
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
@@ -50,5 +50,5 @@ endif()
 
 string(REPLACE ";" "\n" CMAKE_INSTALL_MANIFEST_CONTENT
        "${CMAKE_INSTALL_MANIFEST_FILES}")
-file(WRITE "/home/jonas/Code2/C++/small_games/pacman/${CMAKE_INSTALL_MANIFEST}"
+file(WRITE "/home/jonas/dev/cpp/small_games/pacman/${CMAKE_INSTALL_MANIFEST}"
      "${CMAKE_INSTALL_MANIFEST_CONTENT}")

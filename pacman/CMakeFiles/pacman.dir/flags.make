@@ -4,7 +4,7 @@
 # compile C with /usr/bin/cc
 C_DEFINES = 
 
-C_INCLUDES = -I/home/jonas/Code2/C++/small_games/pacman/sokol
+C_INCLUDES = -I/home/jonas/dev/cpp/small_games/pacman/sokol
 
 C_FLAGS = -std=gnu11
 

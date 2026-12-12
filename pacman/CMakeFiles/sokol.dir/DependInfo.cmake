@@ -8,7 +8,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
-  "/home/jonas/Code2/C++/small_games/pacman/sokol/sokol.c" "CMakeFiles/sokol.dir/sokol/sokol.c.o" "gcc" "CMakeFiles/sokol.dir/sokol/sokol.c.o.d"
+  "/home/jonas/dev/cpp/small_games/pacman/sokol/sokol.c" "CMakeFiles/sokol.dir/sokol/sokol.c.o" "gcc" "CMakeFiles/sokol.dir/sokol/sokol.c.o.d"
   )
 
 # Targets to which this target links.

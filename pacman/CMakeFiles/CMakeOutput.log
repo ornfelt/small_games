@@ -8,7 +8,7 @@ The output was:
 0
 MSBuild version 17.4.1+9a89d02ff for .NET Framework
 Build started 2023-08-16 17:11:12.
-Project "C:\Users\jonas\OneDrive\Documents\Code\C++\small_games\pacman\CMakeFiles\3.25.3\CompilerIdC\CompilerIdC.vcxproj" on node 1 (default targets).
+Project "C:\Users\jonas\OneDrive\Documents\code\cpp\small_games\pacman\CMakeFiles\3.25.3\CompilerIdC\CompilerIdC.vcxproj" on node 1 (default targets).
 PrepareForBuild:
   Creating directory "Debug\".
   Creating directory "Debug\CompilerIdC.tlog\".
@@ -19,7 +19,7 @@ ClCompile:
   CMakeCCompilerId.c
 Link:
   C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.34.31933\bin\HostX64\x64\link.exe /ERRORREPORT:QUEUE /OUT:".\CompilerIdC.exe" /INCREMENTAL:NO /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /PDB:".\CompilerIdC.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:".\CompilerIdC.lib" /MACHINE:X64 Debug\CMakeCCompilerId.obj
-  CompilerIdC.vcxproj -> C:\Users\jonas\OneDrive\Documents\Code\C++\small_games\pacman\CMakeFiles\3.25.3\CompilerIdC\CompilerIdC.exe
+  CompilerIdC.vcxproj -> C:\Users\jonas\OneDrive\Documents\code\cpp\small_games\pacman\CMakeFiles\3.25.3\CompilerIdC\CompilerIdC.exe
 PostBuildEvent:
   for %%i in (cl.exe) do @echo CMAKE_C_COMPILER=%%~$PATH:i
   :VCEnd
@@ -27,7 +27,7 @@ PostBuildEvent:
 FinalizeBuildStatus:
   Deleting file "Debug\CompilerIdC.tlog\unsuccessfulbuild".
   Touching "Debug\CompilerIdC.tlog\CompilerIdC.lastbuildstate".
-Done Building Project "C:\Users\jonas\OneDrive\Documents\Code\C++\small_games\pacman\CMakeFiles\3.25.3\CompilerIdC\CompilerIdC.vcxproj" (default targets).
+Done Building Project "C:\Users\jonas\OneDrive\Documents\code\cpp\small_games\pacman\CMakeFiles\3.25.3\CompilerIdC\CompilerIdC.vcxproj" (default targets).
 
 Build succeeded.
     0 Warning(s)
@@ -40,7 +40,7 @@ Compilation of the C compiler identification source "CMakeCCompilerId.c" produce
 
 Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CompilerIdC.vcxproj"
 
-The C compiler identification is MSVC, found in "C:/Users/jonas/OneDrive/Documents/Code/C++/small_games/pacman/CMakeFiles/3.25.3/CompilerIdC/CompilerIdC.exe"
+The C compiler identification is MSVC, found in "C:/Users/jonas/OneDrive/Documents/code/cpp/small_games/pacman/CMakeFiles/3.25.3/CompilerIdC/CompilerIdC.exe"
 
 Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
 Compiler:  
@@ -51,7 +51,7 @@ The output was:
 0
 MSBuild version 17.4.1+9a89d02ff for .NET Framework
 Build started 2023-08-16 17:11:13.
-Project "C:\Users\jonas\OneDrive\Documents\Code\C++\small_games\pacman\CMakeFiles\3.25.3\CompilerIdCXX\CompilerIdCXX.vcxproj" on node 1 (default targets).
+Project "C:\Users\jonas\OneDrive\Documents\code\cpp\small_games\pacman\CMakeFiles\3.25.3\CompilerIdCXX\CompilerIdCXX.vcxproj" on node 1 (default targets).
 PrepareForBuild:
   Creating directory "Debug\".
   Creating directory "Debug\CompilerIdCXX.tlog\".
@@ -62,7 +62,7 @@ ClCompile:
   CMakeCXXCompilerId.cpp
 Link:
   C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.34.31933\bin\HostX64\x64\link.exe /ERRORREPORT:QUEUE /OUT:".\CompilerIdCXX.exe" /INCREMENTAL:NO /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /PDB:".\CompilerIdCXX.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:".\CompilerIdCXX.lib" /MACHINE:X64 Debug\CMakeCXXCompilerId.obj
-  CompilerIdCXX.vcxproj -> C:\Users\jonas\OneDrive\Documents\Code\C++\small_games\pacman\CMakeFiles\3.25.3\CompilerIdCXX\CompilerIdCXX.exe
+  CompilerIdCXX.vcxproj -> C:\Users\jonas\OneDrive\Documents\code\cpp\small_games\pacman\CMakeFiles\3.25.3\CompilerIdCXX\CompilerIdCXX.exe
 PostBuildEvent:
   for %%i in (cl.exe) do @echo CMAKE_CXX_COMPILER=%%~$PATH:i
   :VCEnd
@@ -70,7 +70,7 @@ PostBuildEvent:
 FinalizeBuildStatus:
   Deleting file "Debug\CompilerIdCXX.tlog\unsuccessfulbuild".
   Touching "Debug\CompilerIdCXX.tlog\CompilerIdCXX.lastbuildstate".
-Done Building Project "C:\Users\jonas\OneDrive\Documents\Code\C++\small_games\pacman\CMakeFiles\3.25.3\CompilerIdCXX\CompilerIdCXX.vcxproj" (default targets).
+Done Building Project "C:\Users\jonas\OneDrive\Documents\code\cpp\small_games\pacman\CMakeFiles\3.25.3\CompilerIdCXX\CompilerIdCXX.vcxproj" (default targets).
 
 Build succeeded.
     0 Warning(s)
@@ -83,29 +83,29 @@ Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" p
 
 Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CompilerIdCXX.vcxproj"
 
-The CXX compiler identification is MSVC, found in "C:/Users/jonas/OneDrive/Documents/Code/C++/small_games/pacman/CMakeFiles/3.25.3/CompilerIdCXX/CompilerIdCXX.exe"
+The CXX compiler identification is MSVC, found in "C:/Users/jonas/OneDrive/Documents/code/cpp/small_games/pacman/CMakeFiles/3.25.3/CompilerIdCXX/CompilerIdCXX.exe"
 
 Detecting C compiler ABI info compiled with the following output:
-Change Dir: C:/Users/jonas/OneDrive/Documents/Code/C++/small_games/pacman/CMakeFiles/CMakeScratch/TryCompile-26pblg
+Change Dir: C:/Users/jonas/OneDrive/Documents/code/cpp/small_games/pacman/CMakeFiles/CMakeScratch/TryCompile-26pblg
 
 Run Build Command(s):C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe cmTC_e875f.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:m && MSBuild version 17.4.1+9a89d02ff for .NET Framework
   Microsoft (R) C/C++ Optimizing Compiler Version 19.34.31937 for x64
   CMakeCCompilerABI.c
   Copyright (C) Microsoft Corporation.  All rights reserved.
   cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\"Debug\"" /Gm- /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_e875f.dir\Debug\\" /Fd"cmTC_e875f.dir\Debug\vc143.pdb" /external:W3 /Gd /TC /errorReport:queue "C:\Program Files\CMake\share\cmake-3.25\Modules\CMakeCCompilerABI.c"
-  cmTC_e875f.vcxproj -> C:\Users\jonas\OneDrive\Documents\Code\C++\small_games\pacman\CMakeFiles\CMakeScratch\TryCompile-26pblg\Debug\cmTC_e875f.exe
+  cmTC_e875f.vcxproj -> C:\Users\jonas\OneDrive\Documents\code\cpp\small_games\pacman\CMakeFiles\CMakeScratch\TryCompile-26pblg\Debug\cmTC_e875f.exe
 
 
 
 Detecting CXX compiler ABI info compiled with the following output:
-Change Dir: C:/Users/jonas/OneDrive/Documents/Code/C++/small_games/pacman/CMakeFiles/CMakeScratch/TryCompile-24dzwi
+Change Dir: C:/Users/jonas/OneDrive/Documents/code/cpp/small_games/pacman/CMakeFiles/CMakeScratch/TryCompile-24dzwi
 
 Run Build Command(s):C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe cmTC_d3d63.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:m && MSBuild version 17.4.1+9a89d02ff for .NET Framework
   Microsoft (R) C/C++ Optimizing Compiler Version 19.34.31937 for x64
   CMakeCXXCompilerABI.cpp
   Copyright (C) Microsoft Corporation.  All rights reserved.
   cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\"Debug\"" /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /GR /Fo"cmTC_d3d63.dir\Debug\\" /Fd"cmTC_d3d63.dir\Debug\vc143.pdb" /external:W3 /Gd /TP /errorReport:queue "C:\Program Files\CMake\share\cmake-3.25\Modules\CMakeCXXCompilerABI.cpp"
-  cmTC_d3d63.vcxproj -> C:\Users\jonas\OneDrive\Documents\Code\C++\small_games\pacman\CMakeFiles\CMakeScratch\TryCompile-24dzwi\Debug\cmTC_d3d63.exe
+  cmTC_d3d63.vcxproj -> C:\Users\jonas\OneDrive\Documents\code\cpp\small_games\pacman\CMakeFiles\CMakeScratch\TryCompile-24dzwi\Debug\cmTC_d3d63.exe
 
 
 
@@ -121,7 +121,7 @@ The output was:
 
 Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "a.out"
 
-The C compiler identification is Clang, found in "/home/jonas/Code2/C++/small_games/pacman/CMakeFiles/3.25.1/CompilerIdC/a.out"
+The C compiler identification is Clang, found in "/home/jonas/dev/cpp/small_games/pacman/CMakeFiles/3.25.1/CompilerIdC/a.out"
 
 Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
 Compiler: /usr/bin/c++ 
@@ -134,13 +134,13 @@ The output was:
 
 Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "a.out"
 
-The CXX compiler identification is Clang, found in "/home/jonas/Code2/C++/small_games/pacman/CMakeFiles/3.25.1/CompilerIdCXX/a.out"
+The CXX compiler identification is Clang, found in "/home/jonas/dev/cpp/small_games/pacman/CMakeFiles/3.25.1/CompilerIdCXX/a.out"
 
 Detecting C compiler ABI info compiled with the following output:
-Change Dir: /home/jonas/Code2/C++/small_games/pacman/CMakeFiles/CMakeScratch/TryCompile-pbmE33
+Change Dir: /home/jonas/dev/cpp/small_games/pacman/CMakeFiles/CMakeScratch/TryCompile-pbmE33
 
 Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_df34f/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_df34f.dir/build.make CMakeFiles/cmTC_df34f.dir/build
-gmake[1]: Entering directory '/home/jonas/Code2/C++/small_games/pacman/CMakeFiles/CMakeScratch/TryCompile-pbmE33'
+gmake[1]: Entering directory '/home/jonas/dev/cpp/small_games/pacman/CMakeFiles/CMakeScratch/TryCompile-pbmE33'
 Building C object CMakeFiles/cmTC_df34f.dir/CMakeCCompilerABI.c.o
 /usr/bin/cc   -v -MD -MT CMakeFiles/cmTC_df34f.dir/CMakeCCompilerABI.c.o -MF CMakeFiles/cmTC_df34f.dir/CMakeCCompilerABI.c.o.d -o CMakeFiles/cmTC_df34f.dir/CMakeCCompilerABI.c.o -c /usr/share/cmake-3.25/Modules/CMakeCCompilerABI.c
 Debian clang version 14.0.6
@@ -152,7 +152,7 @@ Selected GCC installation: /usr/bin/../lib/gcc/aarch64-linux-gnu/12
 Candidate multilib: .;@m64
 Selected multilib: .;@m64
  (in-process)
- "/usr/lib/llvm-14/bin/clang" -cc1 -triple aarch64-unknown-linux-gnu -emit-obj -mrelax-all --mrelax-relocations -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCCompilerABI.c -mrelocation-model pic -pic-level 2 -pic-is-pie -mframe-pointer=non-leaf -fmath-errno -ffp-contract=on -fno-rounding-math -mconstructor-aliases -funwind-tables=2 -target-cpu generic -target-feature +neon -target-feature +v8a -target-abi aapcs -fallow-half-arguments-and-returns -mllvm -treat-scalable-fixed-error-as-warning -debugger-tuning=gdb -v -fcoverage-compilation-dir=/home/jonas/Code2/C++/small_games/pacman/CMakeFiles/CMakeScratch/TryCompile-pbmE33 -resource-dir /usr/lib/llvm-14/lib/clang/14.0.6 -dependency-file CMakeFiles/cmTC_df34f.dir/CMakeCCompilerABI.c.o.d -MT CMakeFiles/cmTC_df34f.dir/CMakeCCompilerABI.c.o -sys-header-deps -internal-isystem /usr/lib/llvm-14/lib/clang/14.0.6/include -internal-isystem /usr/local/include -internal-isystem /usr/bin/../lib/gcc/aarch64-linux-gnu/12/../../../../aarch64-linux-gnu/include -internal-externc-isystem /usr/include/aarch64-linux-gnu -internal-externc-isystem /include -internal-externc-isystem /usr/include -fdebug-compilation-dir=/home/jonas/Code2/C++/small_games/pacman/CMakeFiles/CMakeScratch/TryCompile-pbmE33 -ferror-limit 19 -fno-signed-char -fgnuc-version=4.2.1 -target-feature +outline-atomics -faddrsig -D__GCC_HAVE_DWARF2_CFI_ASM=1 -o CMakeFiles/cmTC_df34f.dir/CMakeCCompilerABI.c.o -x c /usr/share/cmake-3.25/Modules/CMakeCCompilerABI.c
+ "/usr/lib/llvm-14/bin/clang" -cc1 -triple aarch64-unknown-linux-gnu -emit-obj -mrelax-all --mrelax-relocations -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCCompilerABI.c -mrelocation-model pic -pic-level 2 -pic-is-pie -mframe-pointer=non-leaf -fmath-errno -ffp-contract=on -fno-rounding-math -mconstructor-aliases -funwind-tables=2 -target-cpu generic -target-feature +neon -target-feature +v8a -target-abi aapcs -fallow-half-arguments-and-returns -mllvm -treat-scalable-fixed-error-as-warning -debugger-tuning=gdb -v -fcoverage-compilation-dir=/home/jonas/dev/cpp/small_games/pacman/CMakeFiles/CMakeScratch/TryCompile-pbmE33 -resource-dir /usr/lib/llvm-14/lib/clang/14.0.6 -dependency-file CMakeFiles/cmTC_df34f.dir/CMakeCCompilerABI.c.o.d -MT CMakeFiles/cmTC_df34f.dir/CMakeCCompilerABI.c.o -sys-header-deps -internal-isystem /usr/lib/llvm-14/lib/clang/14.0.6/include -internal-isystem /usr/local/include -internal-isystem /usr/bin/../lib/gcc/aarch64-linux-gnu/12/../../../../aarch64-linux-gnu/include -internal-externc-isystem /usr/include/aarch64-linux-gnu -internal-externc-isystem /include -internal-externc-isystem /usr/include -fdebug-compilation-dir=/home/jonas/dev/cpp/small_games/pacman/CMakeFiles/CMakeScratch/TryCompile-pbmE33 -ferror-limit 19 -fno-signed-char -fgnuc-version=4.2.1 -target-feature +outline-atomics -faddrsig -D__GCC_HAVE_DWARF2_CFI_ASM=1 -o CMakeFiles/cmTC_df34f.dir/CMakeCCompilerABI.c.o -x c /usr/share/cmake-3.25/Modules/CMakeCCompilerABI.c
 clang -cc1 version 14.0.6 based upon LLVM 14.0.6 default target aarch64-unknown-linux-gnu
 ignoring nonexistent directory "/usr/bin/../lib/gcc/aarch64-linux-gnu/12/../../../../aarch64-linux-gnu/include"
 ignoring nonexistent directory "/include"
@@ -175,7 +175,7 @@ Selected GCC installation: /usr/bin/../lib/gcc/aarch64-linux-gnu/12
 Candidate multilib: .;@m64
 Selected multilib: .;@m64
  "/usr/bin/ld" -pie -export-dynamic -EL --hash-style=both --build-id --eh-frame-hdr -m aarch64linux -export-dynamic -dynamic-linker /lib/ld-linux-aarch64.so.1 -o cmTC_df34f /lib/aarch64-linux-gnu/Scrt1.o /lib/aarch64-linux-gnu/crti.o /usr/bin/../lib/gcc/aarch64-linux-gnu/12/crtbeginS.o -L/usr/bin/../lib/gcc/aarch64-linux-gnu/12 -L/lib/aarch64-linux-gnu -L/usr/lib/aarch64-linux-gnu -L/lib -L/usr/lib CMakeFiles/cmTC_df34f.dir/CMakeCCompilerABI.c.o -lgcc --as-needed -lgcc_s --no-as-needed -lc -lgcc --as-needed -lgcc_s --no-as-needed /usr/bin/../lib/gcc/aarch64-linux-gnu/12/crtendS.o /lib/aarch64-linux-gnu/crtn.o
-gmake[1]: Leaving directory '/home/jonas/Code2/C++/small_games/pacman/CMakeFiles/CMakeScratch/TryCompile-pbmE33'
+gmake[1]: Leaving directory '/home/jonas/dev/cpp/small_games/pacman/CMakeFiles/CMakeScratch/TryCompile-pbmE33'
 
 
 
@@ -196,10 +196,10 @@ Parsed C implicit include dir info from above output: rv=done
 
 Parsed C implicit link information from above output:
   link line regex: [^( *|.*[/\])(ld|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\]+-)?ld|collect2)[^/\]*( |$)]
-  ignore line: [Change Dir: /home/jonas/Code2/C++/small_games/pacman/CMakeFiles/CMakeScratch/TryCompile-pbmE33]
+  ignore line: [Change Dir: /home/jonas/dev/cpp/small_games/pacman/CMakeFiles/CMakeScratch/TryCompile-pbmE33]
   ignore line: []
   ignore line: [Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_df34f/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_df34f.dir/build.make CMakeFiles/cmTC_df34f.dir/build]
-  ignore line: [gmake[1]: Entering directory '/home/jonas/Code2/C++/small_games/pacman/CMakeFiles/CMakeScratch/TryCompile-pbmE33']
+  ignore line: [gmake[1]: Entering directory '/home/jonas/dev/cpp/small_games/pacman/CMakeFiles/CMakeScratch/TryCompile-pbmE33']
   ignore line: [Building C object CMakeFiles/cmTC_df34f.dir/CMakeCCompilerABI.c.o]
   ignore line: [/usr/bin/cc   -v -MD -MT CMakeFiles/cmTC_df34f.dir/CMakeCCompilerABI.c.o -MF CMakeFiles/cmTC_df34f.dir/CMakeCCompilerABI.c.o.d -o CMakeFiles/cmTC_df34f.dir/CMakeCCompilerABI.c.o -c /usr/share/cmake-3.25/Modules/CMakeCCompilerABI.c]
   ignore line: [Debian clang version 14.0.6]
@@ -213,7 +213,7 @@ Parsed C implicit link information from above output:
   ignore line: [Selected multilib: .]
   ignore line: [@m64]
   ignore line: [ (in-process)]
-  ignore line: [ "/usr/lib/llvm-14/bin/clang" -cc1 -triple aarch64-unknown-linux-gnu -emit-obj -mrelax-all --mrelax-relocations -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCCompilerABI.c -mrelocation-model pic -pic-level 2 -pic-is-pie -mframe-pointer=non-leaf -fmath-errno -ffp-contract=on -fno-rounding-math -mconstructor-aliases -funwind-tables=2 -target-cpu generic -target-feature +neon -target-feature +v8a -target-abi aapcs -fallow-half-arguments-and-returns -mllvm -treat-scalable-fixed-error-as-warning -debugger-tuning=gdb -v -fcoverage-compilation-dir=/home/jonas/Code2/C++/small_games/pacman/CMakeFiles/CMakeScratch/TryCompile-pbmE33 -resource-dir /usr/lib/llvm-14/lib/clang/14.0.6 -dependency-file CMakeFiles/cmTC_df34f.dir/CMakeCCompilerABI.c.o.d -MT CMakeFiles/cmTC_df34f.dir/CMakeCCompilerABI.c.o -sys-header-deps -internal-isystem /usr/lib/llvm-14/lib/clang/14.0.6/include -internal-isystem /usr/local/include -internal-isystem /usr/bin/../lib/gcc/aarch64-linux-gnu/12/../../../../aarch64-linux-gnu/include -internal-externc-isystem /usr/include/aarch64-linux-gnu -internal-externc-isystem /include -internal-externc-isystem /usr/include -fdebug-compilation-dir=/home/jonas/Code2/C++/small_games/pacman/CMakeFiles/CMakeScratch/TryCompile-pbmE33 -ferror-limit 19 -fno-signed-char -fgnuc-version=4.2.1 -target-feature +outline-atomics -faddrsig -D__GCC_HAVE_DWARF2_CFI_ASM=1 -o CMakeFiles/cmTC_df34f.dir/CMakeCCompilerABI.c.o -x c /usr/share/cmake-3.25/Modules/CMakeCCompilerABI.c]
+  ignore line: [ "/usr/lib/llvm-14/bin/clang" -cc1 -triple aarch64-unknown-linux-gnu -emit-obj -mrelax-all --mrelax-relocations -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCCompilerABI.c -mrelocation-model pic -pic-level 2 -pic-is-pie -mframe-pointer=non-leaf -fmath-errno -ffp-contract=on -fno-rounding-math -mconstructor-aliases -funwind-tables=2 -target-cpu generic -target-feature +neon -target-feature +v8a -target-abi aapcs -fallow-half-arguments-and-returns -mllvm -treat-scalable-fixed-error-as-warning -debugger-tuning=gdb -v -fcoverage-compilation-dir=/home/jonas/dev/cpp/small_games/pacman/CMakeFiles/CMakeScratch/TryCompile-pbmE33 -resource-dir /usr/lib/llvm-14/lib/clang/14.0.6 -dependency-file CMakeFiles/cmTC_df34f.dir/CMakeCCompilerABI.c.o.d -MT CMakeFiles/cmTC_df34f.dir/CMakeCCompilerABI.c.o -sys-header-deps -internal-isystem /usr/lib/llvm-14/lib/clang/14.0.6/include -internal-isystem /usr/local/include -internal-isystem /usr/bin/../lib/gcc/aarch64-linux-gnu/12/../../../../aarch64-linux-gnu/include -internal-externc-isystem /usr/include/aarch64-linux-gnu -internal-externc-isystem /include -internal-externc-isystem /usr/include -fdebug-compilation-dir=/home/jonas/dev/cpp/small_games/pacman/CMakeFiles/CMakeScratch/TryCompile-pbmE33 -ferror-limit 19 -fno-signed-char -fgnuc-version=4.2.1 -target-feature +outline-atomics -faddrsig -D__GCC_HAVE_DWARF2_CFI_ASM=1 -o CMakeFiles/cmTC_df34f.dir/CMakeCCompilerABI.c.o -x c /usr/share/cmake-3.25/Modules/CMakeCCompilerABI.c]
   ignore line: [clang -cc1 version 14.0.6 based upon LLVM 14.0.6 default target aarch64-unknown-linux-gnu]
   ignore line: [ignoring nonexistent directory "/usr/bin/../lib/gcc/aarch64-linux-gnu/12/../../../../aarch64-linux-gnu/include"]
   ignore line: [ignoring nonexistent directory "/include"]
@@ -286,10 +286,10 @@ Parsed C implicit link information from above output:
 
 
 Detecting CXX compiler ABI info compiled with the following output:
-Change Dir: /home/jonas/Code2/C++/small_games/pacman/CMakeFiles/CMakeScratch/TryCompile-FoQ2Al
+Change Dir: /home/jonas/dev/cpp/small_games/pacman/CMakeFiles/CMakeScratch/TryCompile-FoQ2Al
 
 Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_c49bc/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_c49bc.dir/build.make CMakeFiles/cmTC_c49bc.dir/build
-gmake[1]: Entering directory '/home/jonas/Code2/C++/small_games/pacman/CMakeFiles/CMakeScratch/TryCompile-FoQ2Al'
+gmake[1]: Entering directory '/home/jonas/dev/cpp/small_games/pacman/CMakeFiles/CMakeScratch/TryCompile-FoQ2Al'
 Building CXX object CMakeFiles/cmTC_c49bc.dir/CMakeCXXCompilerABI.cpp.o
 /usr/bin/c++   -v -MD -MT CMakeFiles/cmTC_c49bc.dir/CMakeCXXCompilerABI.cpp.o -MF CMakeFiles/cmTC_c49bc.dir/CMakeCXXCompilerABI.cpp.o.d -o CMakeFiles/cmTC_c49bc.dir/CMakeCXXCompilerABI.cpp.o -c /usr/share/cmake-3.25/Modules/CMakeCXXCompilerABI.cpp
 Debian clang version 14.0.6
@@ -301,7 +301,7 @@ Selected GCC installation: /usr/bin/../lib/gcc/aarch64-linux-gnu/12
 Candidate multilib: .;@m64
 Selected multilib: .;@m64
  (in-process)
- "/usr/lib/llvm-14/bin/clang" -cc1 -triple aarch64-unknown-linux-gnu -emit-obj -mrelax-all --mrelax-relocations -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCXXCompilerABI.cpp -mrelocation-model pic -pic-level 2 -pic-is-pie -mframe-pointer=non-leaf -fmath-errno -ffp-contract=on -fno-rounding-math -mconstructor-aliases -funwind-tables=2 -target-cpu generic -target-feature +neon -target-feature +v8a -target-abi aapcs -fallow-half-arguments-and-returns -mllvm -treat-scalable-fixed-error-as-warning -debugger-tuning=gdb -v -fcoverage-compilation-dir=/home/jonas/Code2/C++/small_games/pacman/CMakeFiles/CMakeScratch/TryCompile-FoQ2Al -resource-dir /usr/lib/llvm-14/lib/clang/14.0.6 -dependency-file CMakeFiles/cmTC_c49bc.dir/CMakeCXXCompilerABI.cpp.o.d -MT CMakeFiles/cmTC_c49bc.dir/CMakeCXXCompilerABI.cpp.o -sys-header-deps -internal-isystem /usr/bin/../lib/gcc/aarch64-linux-gnu/12/../../../../include/c++/12 -internal-isystem /usr/bin/../lib/gcc/aarch64-linux-gnu/12/../../../../include/aarch64-linux-gnu/c++/12 -internal-isystem /usr/bin/../lib/gcc/aarch64-linux-gnu/12/../../../../include/c++/12/backward -internal-isystem /usr/lib/llvm-14/lib/clang/14.0.6/include -internal-isystem /usr/local/include -internal-isystem /usr/bin/../lib/gcc/aarch64-linux-gnu/12/../../../../aarch64-linux-gnu/include -internal-externc-isystem /usr/include/aarch64-linux-gnu -internal-externc-isystem /include -internal-externc-isystem /usr/include -fdeprecated-macro -fdebug-compilation-dir=/home/jonas/Code2/C++/small_games/pacman/CMakeFiles/CMakeScratch/TryCompile-FoQ2Al -ferror-limit 19 -fno-signed-char -fgnuc-version=4.2.1 -fcxx-exceptions -fexceptions -target-feature +outline-atomics -faddrsig -D__GCC_HAVE_DWARF2_CFI_ASM=1 -o CMakeFiles/cmTC_c49bc.dir/CMakeCXXCompilerABI.cpp.o -x c++ /usr/share/cmake-3.25/Modules/CMakeCXXCompilerABI.cpp
+ "/usr/lib/llvm-14/bin/clang" -cc1 -triple aarch64-unknown-linux-gnu -emit-obj -mrelax-all --mrelax-relocations -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCXXCompilerABI.cpp -mrelocation-model pic -pic-level 2 -pic-is-pie -mframe-pointer=non-leaf -fmath-errno -ffp-contract=on -fno-rounding-math -mconstructor-aliases -funwind-tables=2 -target-cpu generic -target-feature +neon -target-feature +v8a -target-abi aapcs -fallow-half-arguments-and-returns -mllvm -treat-scalable-fixed-error-as-warning -debugger-tuning=gdb -v -fcoverage-compilation-dir=/home/jonas/dev/cpp/small_games/pacman/CMakeFiles/CMakeScratch/TryCompile-FoQ2Al -resource-dir /usr/lib/llvm-14/lib/clang/14.0.6 -dependency-file CMakeFiles/cmTC_c49bc.dir/CMakeCXXCompilerABI.cpp.o.d -MT CMakeFiles/cmTC_c49bc.dir/CMakeCXXCompilerABI.cpp.o -sys-header-deps -internal-isystem /usr/bin/../lib/gcc/aarch64-linux-gnu/12/../../../../include/c++/12 -internal-isystem /usr/bin/../lib/gcc/aarch64-linux-gnu/12/../../../../include/aarch64-linux-gnu/c++/12 -internal-isystem /usr/bin/../lib/gcc/aarch64-linux-gnu/12/../../../../include/c++/12/backward -internal-isystem /usr/lib/llvm-14/lib/clang/14.0.6/include -internal-isystem /usr/local/include -internal-isystem /usr/bin/../lib/gcc/aarch64-linux-gnu/12/../../../../aarch64-linux-gnu/include -internal-externc-isystem /usr/include/aarch64-linux-gnu -internal-externc-isystem /include -internal-externc-isystem /usr/include -fdeprecated-macro -fdebug-compilation-dir=/home/jonas/dev/cpp/small_games/pacman/CMakeFiles/CMakeScratch/TryCompile-FoQ2Al -ferror-limit 19 -fno-signed-char -fgnuc-version=4.2.1 -fcxx-exceptions -fexceptions -target-feature +outline-atomics -faddrsig -D__GCC_HAVE_DWARF2_CFI_ASM=1 -o CMakeFiles/cmTC_c49bc.dir/CMakeCXXCompilerABI.cpp.o -x c++ /usr/share/cmake-3.25/Modules/CMakeCXXCompilerABI.cpp
 clang -cc1 version 14.0.6 based upon LLVM 14.0.6 default target aarch64-unknown-linux-gnu
 ignoring nonexistent directory "/usr/bin/../lib/gcc/aarch64-linux-gnu/12/../../../../aarch64-linux-gnu/include"
 ignoring nonexistent directory "/include"
@@ -327,7 +327,7 @@ Selected GCC installation: /usr/bin/../lib/gcc/aarch64-linux-gnu/12
 Candidate multilib: .;@m64
 Selected multilib: .;@m64
  "/usr/bin/ld" -pie -export-dynamic -EL --hash-style=both --build-id --eh-frame-hdr -m aarch64linux -export-dynamic -dynamic-linker /lib/ld-linux-aarch64.so.1 -o cmTC_c49bc /lib/aarch64-linux-gnu/Scrt1.o /lib/aarch64-linux-gnu/crti.o /usr/bin/../lib/gcc/aarch64-linux-gnu/12/crtbeginS.o -L/usr/bin/../lib/gcc/aarch64-linux-gnu/12 -L/lib/aarch64-linux-gnu -L/usr/lib/aarch64-linux-gnu -L/lib -L/usr/lib CMakeFiles/cmTC_c49bc.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/bin/../lib/gcc/aarch64-linux-gnu/12/crtendS.o /lib/aarch64-linux-gnu/crtn.o
-gmake[1]: Leaving directory '/home/jonas/Code2/C++/small_games/pacman/CMakeFiles/CMakeScratch/TryCompile-FoQ2Al'
+gmake[1]: Leaving directory '/home/jonas/dev/cpp/small_games/pacman/CMakeFiles/CMakeScratch/TryCompile-FoQ2Al'
 
 
 
@@ -354,10 +354,10 @@ Parsed CXX implicit include dir info from above output: rv=done
 
 Parsed CXX implicit link information from above output:
   link line regex: [^( *|.*[/\])(ld|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\]+-)?ld|collect2)[^/\]*( |$)]
-  ignore line: [Change Dir: /home/jonas/Code2/C++/small_games/pacman/CMakeFiles/CMakeScratch/TryCompile-FoQ2Al]
+  ignore line: [Change Dir: /home/jonas/dev/cpp/small_games/pacman/CMakeFiles/CMakeScratch/TryCompile-FoQ2Al]
   ignore line: []
   ignore line: [Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_c49bc/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_c49bc.dir/build.make CMakeFiles/cmTC_c49bc.dir/build]
-  ignore line: [gmake[1]: Entering directory '/home/jonas/Code2/C++/small_games/pacman/CMakeFiles/CMakeScratch/TryCompile-FoQ2Al']
+  ignore line: [gmake[1]: Entering directory '/home/jonas/dev/cpp/small_games/pacman/CMakeFiles/CMakeScratch/TryCompile-FoQ2Al']
   ignore line: [Building CXX object CMakeFiles/cmTC_c49bc.dir/CMakeCXXCompilerABI.cpp.o]
   ignore line: [/usr/bin/c++   -v -MD -MT CMakeFiles/cmTC_c49bc.dir/CMakeCXXCompilerABI.cpp.o -MF CMakeFiles/cmTC_c49bc.dir/CMakeCXXCompilerABI.cpp.o.d -o CMakeFiles/cmTC_c49bc.dir/CMakeCXXCompilerABI.cpp.o -c /usr/share/cmake-3.25/Modules/CMakeCXXCompilerABI.cpp]
   ignore line: [Debian clang version 14.0.6]
@@ -371,7 +371,7 @@ Parsed CXX implicit link information from above output:
   ignore line: [Selected multilib: .]
   ignore line: [@m64]
   ignore line: [ (in-process)]
-  ignore line: [ "/usr/lib/llvm-14/bin/clang" -cc1 -triple aarch64-unknown-linux-gnu -emit-obj -mrelax-all --mrelax-relocations -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCXXCompilerABI.cpp -mrelocation-model pic -pic-level 2 -pic-is-pie -mframe-pointer=non-leaf -fmath-errno -ffp-contract=on -fno-rounding-math -mconstructor-aliases -funwind-tables=2 -target-cpu generic -target-feature +neon -target-feature +v8a -target-abi aapcs -fallow-half-arguments-and-returns -mllvm -treat-scalable-fixed-error-as-warning -debugger-tuning=gdb -v -fcoverage-compilation-dir=/home/jonas/Code2/C++/small_games/pacman/CMakeFiles/CMakeScratch/TryCompile-FoQ2Al -resource-dir /usr/lib/llvm-14/lib/clang/14.0.6 -dependency-file CMakeFiles/cmTC_c49bc.dir/CMakeCXXCompilerABI.cpp.o.d -MT CMakeFiles/cmTC_c49bc.dir/CMakeCXXCompilerABI.cpp.o -sys-header-deps -internal-isystem /usr/bin/../lib/gcc/aarch64-linux-gnu/12/../../../../include/c++/12 -internal-isystem /usr/bin/../lib/gcc/aarch64-linux-gnu/12/../../../../include/aarch64-linux-gnu/c++/12 -internal-isystem /usr/bin/../lib/gcc/aarch64-linux-gnu/12/../../../../include/c++/12/backward -internal-isystem /usr/lib/llvm-14/lib/clang/14.0.6/include -internal-isystem /usr/local/include -internal-isystem /usr/bin/../lib/gcc/aarch64-linux-gnu/12/../../../../aarch64-linux-gnu/include -internal-externc-isystem /usr/include/aarch64-linux-gnu -internal-externc-isystem /include -internal-externc-isystem /usr/include -fdeprecated-macro -fdebug-compilation-dir=/home/jonas/Code2/C++/small_games/pacman/CMakeFiles/CMakeScratch/TryCompile-FoQ2Al -ferror-limit 19 -fno-signed-char -fgnuc-version=4.2.1 -fcxx-exceptions -fexceptions -target-feature +outline-atomics -faddrsig -D__GCC_HAVE_DWARF2_CFI_ASM=1 -o CMakeFiles/cmTC_c49bc.dir/CMakeCXXCompilerABI.cpp.o -x c++ /usr/share/cmake-3.25/Modules/CMakeCXXCompilerABI.cpp]
+  ignore line: [ "/usr/lib/llvm-14/bin/clang" -cc1 -triple aarch64-unknown-linux-gnu -emit-obj -mrelax-all --mrelax-relocations -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCXXCompilerABI.cpp -mrelocation-model pic -pic-level 2 -pic-is-pie -mframe-pointer=non-leaf -fmath-errno -ffp-contract=on -fno-rounding-math -mconstructor-aliases -funwind-tables=2 -target-cpu generic -target-feature +neon -target-feature +v8a -target-abi aapcs -fallow-half-arguments-and-returns -mllvm -treat-scalable-fixed-error-as-warning -debugger-tuning=gdb -v -fcoverage-compilation-dir=/home/jonas/dev/cpp/small_games/pacman/CMakeFiles/CMakeScratch/TryCompile-FoQ2Al -resource-dir /usr/lib/llvm-14/lib/clang/14.0.6 -dependency-file CMakeFiles/cmTC_c49bc.dir/CMakeCXXCompilerABI.cpp.o.d -MT CMakeFiles/cmTC_c49bc.dir/CMakeCXXCompilerABI.cpp.o -sys-header-deps -internal-isystem /usr/bin/../lib/gcc/aarch64-linux-gnu/12/../../../../include/c++/12 -internal-isystem /usr/bin/../lib/gcc/aarch64-linux-gnu/12/../../../../include/aarch64-linux-gnu/c++/12 -internal-isystem /usr/bin/../lib/gcc/aarch64-linux-gnu/12/../../../../include/c++/12/backward -internal-isystem /usr/lib/llvm-14/lib/clang/14.0.6/include -internal-isystem /usr/local/include -internal-isystem /usr/bin/../lib/gcc/aarch64-linux-gnu/12/../../../../aarch64-linux-gnu/include -internal-externc-isystem /usr/include/aarch64-linux-gnu -internal-externc-isystem /include -internal-externc-isystem /usr/include -fdeprecated-macro -fdebug-compilation-dir=/home/jonas/dev/cpp/small_games/pacman/CMakeFiles/CMakeScratch/TryCompile-FoQ2Al -ferror-limit 19 -fno-signed-char -fgnuc-version=4.2.1 -fcxx-exceptions -fexceptions -target-feature +outline-atomics -faddrsig -D__GCC_HAVE_DWARF2_CFI_ASM=1 -o CMakeFiles/cmTC_c49bc.dir/CMakeCXXCompilerABI.cpp.o -x c++ /usr/share/cmake-3.25/Modules/CMakeCXXCompilerABI.cpp]
   ignore line: [clang -cc1 version 14.0.6 based upon LLVM 14.0.6 default target aarch64-unknown-linux-gnu]
   ignore line: [ignoring nonexistent directory "/usr/bin/../lib/gcc/aarch64-linux-gnu/12/../../../../aarch64-linux-gnu/include"]
   ignore line: [ignoring nonexistent directory "/include"]
@@ -445,16 +445,16 @@ Parsed CXX implicit link information from above output:
 
 
 Performing C SOURCE FILE Test CMAKE_HAVE_LIBC_PTHREAD succeeded with the following output:
-Change Dir: /home/jonas/Code2/C++/small_games/pacman/CMakeFiles/CMakeScratch/TryCompile-fmZtdO
+Change Dir: /home/jonas/dev/cpp/small_games/pacman/CMakeFiles/CMakeScratch/TryCompile-fmZtdO
 
 Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_33713/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_33713.dir/build.make CMakeFiles/cmTC_33713.dir/build
-gmake[1]: Entering directory '/home/jonas/Code2/C++/small_games/pacman/CMakeFiles/CMakeScratch/TryCompile-fmZtdO'
+gmake[1]: Entering directory '/home/jonas/dev/cpp/small_games/pacman/CMakeFiles/CMakeScratch/TryCompile-fmZtdO'
 Building C object CMakeFiles/cmTC_33713.dir/src.c.o
-/usr/bin/cc -DCMAKE_HAVE_LIBC_PTHREAD   -MD -MT CMakeFiles/cmTC_33713.dir/src.c.o -MF CMakeFiles/cmTC_33713.dir/src.c.o.d -o CMakeFiles/cmTC_33713.dir/src.c.o -c /home/jonas/Code2/C++/small_games/pacman/CMakeFiles/CMakeScratch/TryCompile-fmZtdO/src.c
+/usr/bin/cc -DCMAKE_HAVE_LIBC_PTHREAD   -MD -MT CMakeFiles/cmTC_33713.dir/src.c.o -MF CMakeFiles/cmTC_33713.dir/src.c.o.d -o CMakeFiles/cmTC_33713.dir/src.c.o -c /home/jonas/dev/cpp/small_games/pacman/CMakeFiles/CMakeScratch/TryCompile-fmZtdO/src.c
 Linking C executable cmTC_33713
 /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_33713.dir/link.txt --verbose=1
 /usr/bin/cc -rdynamic CMakeFiles/cmTC_33713.dir/src.c.o -o cmTC_33713 
-gmake[1]: Leaving directory '/home/jonas/Code2/C++/small_games/pacman/CMakeFiles/CMakeScratch/TryCompile-fmZtdO'
+gmake[1]: Leaving directory '/home/jonas/dev/cpp/small_games/pacman/CMakeFiles/CMakeScratch/TryCompile-fmZtdO'
 
 
 Source file was:
