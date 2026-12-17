@@ -154,11 +154,11 @@ class Client(object):
         response = requests.post(url, data=payload)
         if response.status_code == 200 and response.text.isalnum():
             access_token = response.text
-            self.conn.sendall('A,%s,%s\n' % (username, access_token))
+            self.conn.sendall(('A,%s,%s\n' % (username, access_token)).encode('utf-8'))
         else:
             raise Exception('Failed to authenticate.')
     def set_block(self, x, y, z, w):
-        self.conn.sendall('B,%d,%d,%d,%d\n' % (x, y, z, w))
+        self.conn.sendall(('B,%d,%d,%d,%d\n' % (x, y, z, w)).encode('utf-8'))
     def set_blocks(self, blocks, w):
         key = lambda block: (block[1], block[0], block[2])
         for x, y, z in sorted(blocks, key=key):
